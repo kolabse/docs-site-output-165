@@ -1,6 +1,6 @@
 {
-  "source_sha": "d7941b654e79a050684c2157b49d196655eaf988",
-  "pipeline_id": "46155340921",
+  "source_sha": "11c51898086923014d2f705fe81bcbc51efd1dc0",
+  "pipeline_id": "46161151657",
   "audience": "public",
   "files": {
     "assets/abnfDiagram-YUKMZFIV-QUT7THdn.js": "858114a0e68b8252e0f98ebfb99e3777846473d096c35c303ad9e2f794e25c7d",
@@ -72,16 +72,18 @@
     "assets/vennDiagram-BLWOH2XV-BF5a204A.js": "31893584522909cd3cc7b2889529a69eb84dcbe6593202bddccc49fdc02cce0c",
     "assets/wardleyDiagram-YMQ3BMBF-DM5zwGKL.js": "c3142e46288c5b346e91eee3439e392acf8f3f97962d14045bc19372b7309fe4",
     "assets/xychartDiagram-TAQBALBS-BXwwtohZ.js": "6ac888fa8adc6500dc82d3db5a6266b2a3caa8b7e411f82ae5e29b9c2a38414b",
-    "index.html": "a25de24fd6dfcd7a082ee81e9ffe791765030d04fbf2251b7c99a5b0b9e9681d",
+    "index.html": "225dc4c876cb736204cf1f87493508c71c5f5d8e8415df80afd4dd632f0cceff",
     "licenses.html": "b92c5cb849fec88416d76b4c1a1453e49ffcfbd056bd9d319052c53f6409e8cc",
+    "retries.html": "64b2d3beea0e91a1091f856149631879efa9f506f2ea9c7ebddcc85e0b6e1558",
     "search/lunr.js": "c1a28d9e95163292fbcc07ff794f1f0e1ade8741c513afe96d5b1046a18110bc",
     "search/lunr.multi.js": "b096a0e82b79c55dc83b9d7506eb871c0c4ef95324e24b1d985833dda2e0fb39",
     "search/lunr.ru.js": "dcb5bbee18f742928488115c549cbbee30cef7ae04cd4c1b7f635fd97cf1244d",
     "search/lunr.stemmer.support.js": "9acfb121aae107828dc54f15cf779ef4a151cdaaade158be705a26e6e96ec618",
     "search/main.js": "22961b345ceba9b3a9146577190672a7b1c6881bb84c05bec1e2d0f3a3312389",
-    "search/search_index.json": "0432d1e9be9e5258a83c3390d6707270aff16bee8ed8a6380cc20c0507dc4581",
+    "search/search_index.json": "6a635bfa59be17fabb5212e838732da7a94909d1bf95eb449aeb0b2292258bea",
     "search/worker.js": "b486eab6682d02b7c6ec7bdc965bb051661ee2c6a42bb3442b559cb2c6e2c73c",
-    "sitemap.xml": "115b2e77f7f610795e76914487ec091059fe007055310e4b4350204392b0d581",
-    "sitemap.xml.gz": "1575c8ca624922c397c8f88db467356268b1a95cf4ed8ee49d75e85cd697bab0"
+    "shift.html": "4651c9171cfe66b6c8edd7f9e68d942f7a57673b85f20eeec002eb0cb927b98d",
+    "sitemap.xml": "5571e76abfe013445083a02ab98c3dd86db0ed9c3ce85bf18b880d77f3574f41",
+    "sitemap.xml.gz": "6ea03c5db9d281c839b5ab0d5c5dcd223ec9929b038876039cfd18fddf7304f6"
   }
 }
